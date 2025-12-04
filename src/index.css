@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+/* Custom CSS for font configuration */
+@layer base {
+  html {
+    font-family: "Nunito Sans", ui-sans-serif, system-ui, sans-serif;
+  }
+
+  body {
+    font-family: "Nunito Sans", ui-sans-serif, system-ui, sans-serif;
+    font-weight: 400;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* Custom font utilities */
+@layer utilities {
+  /* Nunito Sans */
+  .font-nunito {
+    font-family: "Nunito Sans", ui-sans-serif, system-ui, sans-serif;
+  }
+
+  /* Josefin Sans */
+  .font-jos {
+    font-family: "Josefin Sans", ui-sans-serif, system-ui, sans-serif;
+  }
+
+  /* Font weight utilities for both fonts */
+  .font-thin {
+    font-weight: 100;
+  }
+  .font-extralight {
+    font-weight: 200;
+  }
+  .font-light {
+    font-weight: 300;
+  }
+  .font-normal {
+    font-weight: 400;
+  }
+  .font-medium {
+    font-weight: 500;
+  }
+  .font-semibold {
+    font-weight: 600;
+  }
+  .font-bold {
+    font-weight: 700;
+  }
+  .font-extrabold {
+    font-weight: 800;
+  }
+  .font-black {
+    font-weight: 900;
+  }
+}
+
+/* Custom color utilities for your brand */
+@layer utilities {
+  /* CourtLine Green */
+  .text-courtline-green {
+    color: #81c448;
+  }
+  .bg-courtline-green {
+    background-color: #81c448;
+  }
+  .border-courtline-green {
+    border-color: #81c448;
+  }
+  .hover\:text-courtline-green:hover {
+    color: #81c448;
+  }
+  .hover\:bg-courtline-green:hover {
+    background-color: #81c448;
+  }
+
+  /* Heading Color */
+  .text-heading {
+    color: #535353;
+  }
+  .bg-heading {
+    background-color: #535353;
+  }
+  .border-heading {
+    border-color: #535353;
+  }
+  .hover\:text-heading:hover {
+    color: #535353;
+  }
+  .hover\:bg-heading:hover {
+    background-color: #535353;
+  }
+
+  /* Grey Color - Same as heading color (#535353) */
+  .text-grey {
+    color: #535353;
+  }
+  .bg-grey {
+    background-color: #535353;
+  }
+  .border-grey {
+    border-color: #535353;
+  }
+  .hover\:text-grey:hover {
+    color: #535353;
+  }
+  .hover\:bg-grey:hover {
+    background-color: #535353;
+  }
+}
